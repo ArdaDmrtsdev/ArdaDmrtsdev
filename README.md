@@ -3,7 +3,7 @@
 ---
 
 - I'm currently working on **Spring and Backend Systems**, **REST APIs** and **Database Design**
-- I'm currently learning **C++, Image Processing and Machine Learning**
+- I'm currently learning **C and C++, Image Processing and Machine Learning**
 
 ## Connect with me:
 
