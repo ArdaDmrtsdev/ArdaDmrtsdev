@@ -26,6 +26,7 @@
   <a href="https://pandas.pydata.org" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
   </a>
+  ![C++](https://skillicons.dev/icons?i=cpp)
   <a href="https://www.java.com" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=java&theme=light" width="48" height="48" alt="Java" />
   </a>
