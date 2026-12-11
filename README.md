@@ -24,8 +24,6 @@
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=py&theme=light" width="48" height="48" alt="Python" />
   </a>
- 
-  
     <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=html&theme=light" width="48" height="48" alt="HTML" />
   </a>
