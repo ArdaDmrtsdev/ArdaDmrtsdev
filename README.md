@@ -25,14 +25,15 @@
     <img src="https://skillicons.dev/icons?i=py&theme=light" width="48" height="48" alt="Python" />
   </a>
  
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=bootstrap&theme=light" width="48" height="48" alt="Bootstrap" />
-  </a>
+  
     <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=html&theme=light" width="48" height="48" alt="HTML" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=css&theme=light" width="48" height="48" alt="CSS" />
+  </a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=bootstrap&theme=light" width="48" height="48" alt="Bootstrap" />
   </a>
   <a href="https://spring.io" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=spring&theme=light" width="48" height="48" alt="Spring" />
